@@ -1,5 +1,7 @@
 ﻿# Cura-Healthcare-Service-Automation-Testing
 Cura Healthcare Service Automation Testing
+Domain: https://katalon-demo-cura.herokuapp.com/
+
 Project Overview
 
 This project contains automated tests for the Cura Healthcare Service demo application using Selenium WebDriver and Python with Pytest as the test runner. The purpose is to verify core functionalities of the web application, including login, appointment booking, and confirmation.
@@ -29,3 +31,4 @@ Submit the appointment.
 
 
 Verify confirmation page loads and displays correct confirmation title.
+
